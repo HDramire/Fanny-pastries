@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+
+@layer base {
+  :root {
+    --background: 35 33% 97%;
+    --foreground: 25 30% 15%;
+
+    --card: 35 30% 95%;
+    --card-foreground: 25 30% 15%;
+
+    --popover: 35 30% 95%;
+    --popover-foreground: 25 30% 15%;
+
+    --primary: 16 65% 45%;
+    --primary-foreground: 35 33% 97%;
+
+    --secondary: 35 25% 88%;
+    --secondary-foreground: 25 30% 20%;
+
+    --muted: 35 20% 90%;
+    --muted-foreground: 25 15% 45%;
+
+    --accent: 25 55% 30%;
+    --accent-foreground: 35 33% 97%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 35 20% 85%;
+    --input: 35 20% 85%;
+    --ring: 16 65% 45%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 35 30% 95%;
+    --sidebar-foreground: 25 30% 15%;
+    --sidebar-primary: 16 65% 45%;
+    --sidebar-primary-foreground: 35 33% 97%;
+    --sidebar-accent: 35 25% 88%;
+    --sidebar-accent-foreground: 25 30% 20%;
+    --sidebar-border: 35 20% 85%;
+    --sidebar-ring: 16 65% 45%;
+
+    /* Custom design tokens */
+    --warm-gradient: linear-gradient(135deg, hsl(35 33% 97%) 0%, hsl(35 30% 92%) 100%);
+    --hero-overlay: linear-gradient(180deg, hsl(25 30% 15% / 0.3) 0%, hsl(25 30% 15% / 0.6) 100%);
+    --card-shadow: 0 4px 20px -4px hsl(25 30% 15% / 0.1);
+    --card-shadow-hover: 0 8px 30px -4px hsl(25 30% 15% / 0.15);
+    --glow-primary: 0 0 40px hsl(16 65% 45% / 0.2);
+  }
+
+  .dark {
+    --background: 25 30% 10%;
+    --foreground: 35 30% 95%;
+
+    --card: 25 25% 15%;
+    --card-foreground: 35 30% 95%;
+
+    --popover: 25 25% 15%;
+    --popover-foreground: 35 30% 95%;
+
+    --primary: 16 60% 55%;
+    --primary-foreground: 25 30% 10%;
+
+    --secondary: 25 20% 20%;
+    --secondary-foreground: 35 30% 95%;
+
+    --muted: 25 20% 18%;
+    --muted-foreground: 35 20% 65%;
+
+    --accent: 35 50% 70%;
+    --accent-foreground: 25 30% 10%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 25 20% 20%;
+    --input: 25 20% 20%;
+    --ring: 16 60% 55%;
+
+    --sidebar-background: 25 25% 12%;
+    --sidebar-foreground: 35 30% 95%;
+    --sidebar-primary: 16 60% 55%;
+    --sidebar-primary-foreground: 25 30% 10%;
+    --sidebar-accent: 25 20% 18%;
+    --sidebar-accent-foreground: 35 30% 95%;
+    --sidebar-border: 25 20% 20%;
+    --sidebar-ring: 16 60% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
